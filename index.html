@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juma Brian | Personal Brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* General Styles */
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Montserrat', sans-serif; line-height: 1.6; color: #333;}
+    a {text-decoration: none; color: inherit;}
+    section {padding: 80px 20px;}
+    .container {max-width: 1200px; margin: auto;}
+    button {cursor: pointer;}
+
+    /* Header */
+    header {background: #004aad; color: white; padding: 20px 0; position: sticky; top: 0; z-index: 1000;}
+    header .container {display: flex; justify-content: space-between; align-items: center;}
+    nav a {margin: 0 15px; font-weight: 600;}
+    nav a:hover {color: #ffd700;}
+
+    /* Hero Section */
+    .hero {background: #e6f0ff; text-align: center; padding: 120px 20px;}
+    .hero h1 {font-size: 3rem; color: #004aad;}
+    .hero p {font-size: 1.2rem; margin: 20px 0;}
+    .hero button {background: #004aad; color: white; padding: 12px 25px; border: none; border-radius: 5px; font-size: 1rem;}
+    .hero button:hover {background: #003080;}
+
+    /* About Section */
+    .about {background: #fff;}
+    .about h2 {text-align: center; margin-bottom: 30px; color: #004aad;}
+    .about p {max-width: 800px; margin: 0 auto 20px; text-align: center;}
+    .about .highlights {display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;}
+    .about .highlight {background: #e6f0ff; padding: 20px; border-radius: 10px; width: 250px; text-align: center; font-weight: 500;}
+
+    /* Services Section */
+    .services {background: #f5f5f5;}
+    .services h2 {text-align: center; margin-bottom: 40px; color: #004aad;}
+    .services .service-list {display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;}
+    .service {background: #fff; padding: 30px; border-radius: 10px; width: 280px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);}
+    .service h3 {margin-bottom: 15px; color: #004aad;}
+    .service p {font-size: 0.95rem;}
+
+    /* Insights / Blog Section */
+    .insights {background: #fff;}
+    .insights h2 {text-align: center; margin-bottom: 40px; color: #004aad;}
+    .insights .posts {display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;}
+    .post {background: #e6f0ff; padding: 20px; border-radius: 10px; width: 280px;}
+    .post h4 {margin-bottom: 10px; color: #004aad;}
+    .post p {font-size: 0.9rem;}
+
+    /* Contact Section */
+    .contact {background: #f5f5f5;}
+    .contact h2 {text-align: center; margin-bottom: 30px; color: #004aad;}
+    .contact form {max-width: 600px; margin: auto; display: flex; flex-direction: column; gap: 15px;}
+    .contact input, .contact textarea {padding: 12px; border-radius: 5px; border: 1px solid #ccc; font-size: 1rem;}
+    .contact button {background: #004aad; color: white; padding: 12px; border: none; border-radius: 5px; font-size: 1rem;}
+    .contact button:hover {background: #003080;}
+    .contact .info {text-align: center; margin-top: 20px;}
+    .contact .info a {color: #004aad; font-weight: 600;}
+
+    /* Footer */
+    footer {background: #004aad; color: white; text-align: center; padding: 20px;}
+    footer p {font-size: 0.9rem;}
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .about .highlights, .services .service-list, .insights .posts {flex-direction: column; align-items: center;}
+    }
+  </style>
+  
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Juma Brian</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">What I Do</a>
+        <a href="#insights">Insights</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <h1>Helping You Master Finance, Career Growth & Success</h1>
+    <p>I share insights, strategies, and tools to boost your professional journey.</p>
+    <button>Work With Me</button>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>Hi, I’m Juma Brian — a finance enthusiast, career strategist, and lifelong learner. I help professionals and businesses understand their finances, grow their careers, and make smarter decisions.</p>
+      <div class="highlights">
+        <div class="highlight">Finance training & consulting experience</div>
+        <div class="highlight">Career coaching for professionals</div>
+        <div class="highlight">Published articles on LinkedIn/X</div>
+        <div class="highlight">Skills: Accounting, Financial Analysis, Excel, Career Strategy</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2>What I Do</h2>
+      <div class="service-list">
+        <div class="service">
+          <h3>Career Guidance</h3>
+          <p>CV tips, interview prep, and job search strategies for professionals and fresh graduates.</p>
+        </div>
+        <div class="service">
+          <h3>Finance Consulting</h3>
+          <p>Personal finance, budgeting, and accounting guidance to make smarter financial decisions.</p>
+        </div>
+        <div class="service">
+          <h3>Training & Workshops</h3>
+          <p>Financial literacy, Excel, and career growth workshops tailored for success.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Insights / Blog -->
+  <section class="insights" id="insights">
+    <div class="container">
+      <h2>Insights & Articles</h2>
+      <div class="posts">
+        <div class="post">
+          <h4>How to Build a Strong CV</h4>
+          <p>Step-by-step guide to make your CV stand out and get interview calls.</p>
+        </div>
+        <div class="post">
+          <h4>Top 5 Finance Mistakes to Avoid</h4>
+          <p>Learn the common mistakes people make with their finances and how to avoid them.</p>
+        </div>
+        <div class="post">
+          <h4>Career Growth Strategies</h4>
+          <p>Tips and strategies to grow professionally and get noticed in your field.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+      <div class="info">
+        <p>Email: <a href="mailto:yourname@email.com">yourname@email.com</a></p>
+        <p>WhatsApp: <a href="tel:+254XXXXXXXX">+254XXXXXXXX</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Juma Brian. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
